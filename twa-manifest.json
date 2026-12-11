@@ -1,0 +1,41 @@
+{
+  "packageId": "kr.co.parkgolfdoctor.padaki",
+  "host": "web-0829bk8nf7.skywork.website",
+  "name": "파닥이 · 파크골프닥터",
+  "launcherName": "파닥이",
+  "display": "standalone",
+  "themeColor": "#ff6b35",
+  "themeColorDark": "#17213a",
+  "navigationColor": "#fffaf6",
+  "navigationColorDark": "#17213a",
+  "navigationDividerColor": "#fffaf6",
+  "navigationDividerColorDark": "#17213a",
+  "backgroundColor": "#fffaf6",
+  "enableNotifications": true,
+  "startUrl": "/",
+  "iconUrl": "https://web-0829bk8nf7.skywork.website/favicon.ico",
+  "maskableIconUrl": "https://web-0829bk8nf7.skywork.website/favicon.ico",
+  "splashScreenFadeOutDuration": 250,
+  "signingKey": {
+    "path": "android.keystore",
+    "alias": "padaki"
+  },
+  "appVersionName": "1.0.0",
+  "appVersionCode": 1,
+  "shortcuts": [],
+  "generatorApp": "bubblewrap-cli",
+  "webManifestUrl": "https://web-0829bk8nf7.skywork.website/manifest.webmanifest",
+  "fallbackType": "customtabs",
+  "features": {},
+  "alphaDependencies": {
+    "enabled": false
+  },
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "isMetaQuest": false,
+  "minSdkVersion": 23,
+  "orientation": "portrait",
+  "fingerprints": [],
+  "additionalTrustedOrigins": [],
+  "retainedBundles": []
+}

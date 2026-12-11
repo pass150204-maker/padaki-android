@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">파닥이</string>
+    <string name="launch_url">https://web-0829bk8nf7.skywork.website/</string>
+    <string name="provider_authority">kr.co.parkgolfdoctor.padaki.fileprovider</string>
+    <string name="asset_statements">[{
+        \"relation\": [\"delegate_permission/common.handle_all_urls\"],
+        \"target\": {
+            \"namespace\": \"web\",
+            \"site\": \"https://web-0829bk8nf7.skywork.website\"
+        }
+    }]</string>
+</resources>
